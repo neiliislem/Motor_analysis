@@ -1,0 +1,16 @@
+Méthode,Bande,Ordre,Nb zéros,Nb pôles,max |p_i|,Marge (1 - max|p|),Stable BIBO
+butterworth,BF,14,14,14,0.9994589890773664,0.0005410109226335891,True
+butterworth,MF,12,12,12,0.9866019912324879,0.01339800876751207,True
+butterworth,HF,14,14,14,0.9368429941935185,0.06315700580648154,True
+rectangulaire,BF,1080,1080,1080,0.0,1.0,True
+rectangulaire,MF,216,216,216,0.0,1.0,True
+rectangulaire,HF,86,86,86,0.0,1.0,True
+hann,BF,3720,3720,3720,0.0,1.0,True
+hann,MF,744,744,744,0.0,1.0,True
+hann,HF,298,298,298,0.0,1.0,True
+kaiser,BF,4352,4352,4352,0.0,1.0,True
+kaiser,MF,872,872,872,0.0,1.0,True
+kaiser,HF,350,350,350,0.0,1.0,True
+blackman,BF,6600,6600,6600,0.0,1.0,True
+blackman,MF,1320,1320,1320,0.0,1.0,True
+blackman,HF,528,528,528,0.0,1.0,True
