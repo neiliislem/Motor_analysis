@@ -8,11 +8,11 @@
 | Hann | RIF | BF:3720 / MF:744 / HF:298 | 55.2 | 16.2 | Oui | Oui (exacte, sym.) | Oui (pôles en z=0) | 1016.0 |
 | Blackman | RIF | BF:6600 / MF:1320 / HF:528 | 83.0 | 23.5 | Oui | Oui (exacte, sym.) | Oui (pôles en z=0) | 4416.9 |
 | Kaiser | RIF | BF:4352 / MF:872 / HF:350 | 65.5 | 18.9 | Oui | Oui (exacte, sym.) | Oui (pôles en z=0) | 1531.7 |
-| Butterworth | RII (SOS) | BF:14 / MF:12 / HF:14 | 41.3 | 41.3 | Oui | Non (RII causal) | Oui (max|p|=0.999459) | 7.8 |
+| Butterworth | RII (SOS) | BF:14 / MF:12 / HF:14 | 41.3 | 41.3 | Oui | Non (RII causal) | Oui (max\|p\|=0.999459) | 7.8 |
 
 ## Détail par bande (BF, MF, HF)
 
-| Méthode | Type | Bande | Ordre | Nb coeffs | Ondulation BP (dB) | Atténuation hors bande gabarit (dB) | Atténuation hors bande ws (dB) | Respect gabarit (≥40 dB) | Linéarité phase | Écart-type retard groupe (éch.) | max |p_i| | Stabilité BIBO | Temps 3 bandes / 1s (ms) |
+| Méthode | Type | Bande | Ordre | Nb coeffs | Ondulation BP (dB) | Atténuation hors bande gabarit (dB) | Atténuation hors bande ws (dB) | Respect gabarit (≥40 dB) | Linéarité phase | Écart-type retard groupe (éch.) | max \|p_i\| | Stabilité BIBO | Temps 3 bandes / 1s (ms) |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | rectangulaire | RIF | BF | 1080 | 1081 | 1.8077 | 20.0 | 11.8 | Non | Oui (exacte, sym.) | 0.0 | 0.0 | Oui | 53.7 |
 | rectangulaire | RIF | MF | 216 | 217 | 1.3306 | 21.2 | 21.3 | Non | Oui (exacte, sym.) | 0.0 | 0.0 | Oui | 53.7 |

@@ -766,14 +766,17 @@ def plot_zero_padding_effect(
 # ---------------------------------------------------------------------------
 
 def _df_to_markdown(df: pd.DataFrame) -> str:
-    """Formate un DataFrame en tableau Markdown sans dépendance externe."""
-    headers = [str(c) for c in df.columns]
+    """Formate un DataFrame en tableau Markdown valide (échappe les '|' dans les cellules)."""
+    def _esc(val) -> str:
+        return str(val).replace("|", r"\|")
+
+    headers = [_esc(c) for c in df.columns]
     lines = [
         "| " + " | ".join(headers) + " |",
         "| " + " | ".join(["---"] * len(headers)) + " |",
     ]
     for _, row in df.iterrows():
-        lines.append("| " + " | ".join(str(row[c]) for c in df.columns) + " |")
+        lines.append("| " + " | ".join(_esc(row[c]) for c in df.columns) + " |")
     return "\n".join(lines)
 
 
